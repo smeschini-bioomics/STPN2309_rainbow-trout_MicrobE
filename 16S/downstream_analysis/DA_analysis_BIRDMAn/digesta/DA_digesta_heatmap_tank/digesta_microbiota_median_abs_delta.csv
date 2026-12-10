@@ -1,0 +1,8 @@
+"","tissue","layer","day","median_abs_delta","ci_lower","ci_upper","n_tested"
+"Midgut_Digesta_microbiota_1","Midgut","Digesta_microbiota",1,0.476743819345276,0.327768664050025,0.580716298352975,118
+"Midgut_Digesta_microbiota_2","Midgut","Digesta_microbiota",2,0.535851110268351,0.426952192360999,0.908141936611139,118
+"Midgut_Digesta_microbiota_3","Midgut","Digesta_microbiota",3,0.496182174794751,0.42211360490875,0.676953977194123,118
+"Midgut_Digesta_microbiota_4","Midgut","Digesta_microbiota",4,0.466075241294297,0.323507579416297,0.594730981366229,118
+"Midgut_Digesta_microbiota_10","Midgut","Digesta_microbiota",10,0.4070076240475,0.327035870512904,0.550820029328097,118
+"Midgut_Digesta_microbiota_15","Midgut","Digesta_microbiota",15,0.654832282352749,0.502270431882386,0.761878163239386,118
+"Midgut_Digesta_microbiota_22","Midgut","Digesta_microbiota",22,0.465400708303025,0.358529439713517,0.597352061968408,118

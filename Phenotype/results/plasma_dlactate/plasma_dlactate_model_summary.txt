@@ -1,0 +1,100 @@
+Final model for: plasma_dlactate 
+
+ Family: Gamma  ( log )
+Formula:          Plasma_D_Lactate ~ day * diet + (1 | rearing_tank)
+Dispersion:                        ~day * diet
+Data: data_no_fasted
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+   2417.2    2527.6   -1179.6    2359.2       303 
+
+Random effects:
+
+Conditional model:
+ Groups       Name        Variance Std.Dev.
+ rearing_tank (Intercept) 0.001183 0.03439 
+Number of obs: 332, groups:  rearing_tank, 6
+
+Conditional model:
+                  Estimate Std. Error z value Pr(>|z|)    
+(Intercept)       3.340233   0.053277   62.70  < 2e-16 ***
+dayDay 2         -0.155431   0.075869   -2.05   0.0405 *  
+dayDay 3          0.002236   0.065782    0.03   0.9729    
+dayDay 4         -0.015327   0.056092   -0.27   0.7847    
+dayDay 10        -0.134604   0.060259   -2.23   0.0255 *  
+dayDay 15        -0.207215   0.100169   -2.07   0.0386 *  
+dayDay 22        -0.349646   0.079245   -4.41 1.02e-05 ***
+dietHC            0.372151   0.087220    4.27 1.98e-05 ***
+dayDay 2:dietHC   0.217546   0.115005    1.89   0.0585 .  
+dayDay 3:dietHC   0.016929   0.109711    0.15   0.8774    
+dayDay 4:dietHC   0.015663   0.110810    0.14   0.8876    
+dayDay 10:dietHC  0.242771   0.116368    2.09   0.0370 *  
+dayDay 15:dietHC  0.099938   0.137724    0.73   0.4681    
+dayDay 22:dietHC  0.251445   0.120541    2.09   0.0370 *  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Dispersion model:
+                 Estimate Std. Error z value Pr(>|z|)    
+(Intercept)       2.83605    0.28625   9.908  < 2e-16 ***
+dayDay 2         -0.26030    0.40929  -0.636  0.52478    
+dayDay 3          0.26242    0.41267   0.636  0.52484    
+dayDay 4          1.24713    0.40727   3.062  0.00220 ** 
+dayDay 10         0.72381    0.41418   1.748  0.08053 .  
+dayDay 15        -1.13064    0.40339  -2.803  0.00506 ** 
+dayDay 22        -0.44814    0.40918  -1.095  0.27342    
+dietHC           -0.58212    0.40318  -1.444  0.14879    
+dayDay 2:dietHC   0.64855    0.57711   1.124  0.26110    
+dayDay 3:dietHC   0.05792    0.58589   0.099  0.92126    
+dayDay 4:dietHC  -1.32992    0.57365  -2.318  0.02043 *  
+dayDay 10:dietHC -0.95536    0.58202  -1.641  0.10070    
+dayDay 15:dietHC  1.13128    0.57191   1.978  0.04792 *  
+dayDay 22:dietHC  0.57414    0.58078   0.989  0.32288    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+Convergence checks:
+performance::check_convergence:
+[1] TRUE
+
+insight::is_converged:
+[1] TRUE
+
+fit$convergence:
+[1] 0
+
+fit$message:
+[1] "relative convergence (4)"
+
+sdr$pdHess:
+[1] TRUE
+
+
+DHARMa diagnostics:
+
+	Asymptotic one-sample Kolmogorov-Smirnov test
+
+data:  simulationOutput$scaledResiduals
+D = 0.02747, p-value = 0.9636
+alternative hypothesis: two-sided
+
+
+	DHARMa nonparametric dispersion test via sd of residuals fitted vs. simulated
+
+data:  simulationOutput
+dispersion = 1.007, p-value = 0.93
+alternative hypothesis: two.sided
+
+
+	DHARMa outlier test based on exact binomial test with approximate expectations
+
+data:  res_final
+outliers at both margin(s) = 0, observations = 332, p-value = 1
+alternative hypothesis: true probability of success is not equal to 0.001998002
+95 percent confidence interval:
+ 0.00000000 0.01104958
+sample estimates:
+frequency of outliers (expected: 0.001998001998002 ) 
+                                                   0 
+

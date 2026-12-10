@@ -1,0 +1,17 @@
+"tissue","exclude","diet","day","n_samples"
+"Liver",FALSE,"HC",1,12
+"Liver",FALSE,"NC",1,12
+"Liver",FALSE,"HC",2,12
+"Liver",FALSE,"NC",2,12
+"Liver",FALSE,"HC",3,12
+"Liver",FALSE,"NC",3,12
+"Liver",FALSE,"HC",4,12
+"Liver",FALSE,"NC",4,12
+"Liver",FALSE,"HC",10,12
+"Liver",FALSE,"NC",10,12
+"Liver",FALSE,"HC",15,12
+"Liver",FALSE,"NC",15,12
+"Liver",FALSE,"HC",22,12
+"Liver",FALSE,"NC",22,12
+"Liver",TRUE,"Fasted",0,12
+"Liver",TRUE,"QC",NA,25

@@ -1,0 +1,56 @@
+Model summary for: g6pcb2a 
+Selected model: gamma_disp 
+Contrast interpretation: estimate is on the log scale; exp(estimate) is the HC/NC ratio. 
+
+ Family: Gamma  ( log )
+Formula:          RC ~ day * diet + (1 | rearing_tank)
+Dispersion:          ~day * diet
+Data: data_no_fasted
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+    138.8     223.3     -40.4      80.8       107 
+
+Random effects:
+
+Conditional model:
+ Groups       Name        Variance  Std.Dev. 
+ rearing_tank (Intercept) 3.266e-11 5.715e-06
+Number of obs: 136, groups:  rearing_tank, 6
+
+Conditional model:
+             Estimate Std. Error z value Pr(>|z|)    
+(Intercept)   -1.5569     0.2059  -7.562 3.97e-14 ***
+day2           1.0514     0.3023   3.478 0.000505 ***
+day3           1.1175     0.2648   4.220 2.45e-05 ***
+day4           0.9738     0.2705   3.600 0.000318 ***
+day10         -0.3723     0.3201  -1.163 0.244777    
+day15         -0.6989     0.2727  -2.563 0.010376 *  
+day22         -0.2240     0.2518  -0.890 0.373678    
+dietHC         1.2131     0.4036   3.006 0.002647 ** 
+day2:dietHC   -0.8525     0.5134  -1.660 0.096832 .  
+day3:dietHC   -0.1409     0.4641  -0.304 0.761349    
+day4:dietHC    0.4233     0.4656   0.909 0.363340    
+day10:dietHC   1.6050     0.4853   3.307 0.000942 ***
+day15:dietHC   1.6045     0.4614   3.478 0.000506 ***
+day22:dietHC   0.9620     0.4731   2.033 0.042024 *  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Dispersion model:
+             Estimate Std. Error z value Pr(>|z|)   
+(Intercept)    0.7630     0.3977   1.919  0.05505 . 
+day2           0.1735     0.6164   0.281  0.77836   
+day3           0.5191     0.5844   0.888  0.37438   
+day4           0.4153     0.5830   0.712  0.47624   
+day10         -0.1484     0.5898  -0.252  0.80141   
+day15          0.4825     0.6010   0.803  0.42210   
+day22          0.7970     0.5875   1.356  0.17493   
+dietHC        -1.0447     0.5404  -1.933  0.05323 . 
+day2:dietHC    0.9905     0.8570   1.156  0.24776   
+day3:dietHC    1.3826     0.8426   1.641  0.10083   
+day4:dietHC    1.1462     0.7915   1.448  0.14758   
+day10:dietHC   2.6139     0.8342   3.133  0.00173 **
+day15:dietHC   1.4181     0.8159   1.738  0.08220 . 
+day22:dietHC   0.4018     0.8100   0.496  0.61987   
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1

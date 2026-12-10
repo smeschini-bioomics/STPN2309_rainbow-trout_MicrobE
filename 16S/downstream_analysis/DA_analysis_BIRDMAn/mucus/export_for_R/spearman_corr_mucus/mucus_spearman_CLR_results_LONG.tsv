@@ -1,0 +1,36 @@
+asv_id	physiological_trait	spearman_rho	BH_adjusted_p	significance	asv_label	tax_label
+ASV_1819	Body Weight	0.23250483448316414	0.09383278349975727	°	ASV_1819 | g__Malacoplasma	g__Malacoplasma
+ASV_685	Body Weight	0.031346046266944705	0.8872248892569113		ASV_685 | g__Roseomonas	g__Roseomonas
+ASV_2336	Body Weight	0.12792417823135205	0.475702407216916		ASV_2336 | g__Paracoccus	g__Paracoccus
+ASV_3018	Body Weight	-0.2320647915512451	0.09383278349975727	°	ASV_3018 | g__Brevundimonas	g__Brevundimonas
+ASV_1650	Body Weight	0.20364930277599197	0.15859151935504331		ASV_1650 | g__Staphylococcus	g__Staphylococcus
+ASV_3022	Body Weight	0.2710934019742486	0.061756382180827	°	ASV_3022 | g__Staphylococcus	g__Staphylococcus
+ASV_2007	Body Weight	0.27430306031469137	0.061756382180827	°	ASV_2007 | g__Nosocomiicoccus	g__Nosocomiicoccus
+ASV_1819	Plasma Glucose	-0.1967470603006984	0.18573874341779667		ASV_1819 | g__Malacoplasma	g__Malacoplasma
+ASV_685	Plasma Glucose	0.038685956666370196	0.8721258499358336		ASV_685 | g__Roseomonas	g__Roseomonas
+ASV_2336	Plasma Glucose	0.0674601499362046	0.7339926141700763		ASV_2336 | g__Paracoccus	g__Paracoccus
+ASV_3018	Plasma Glucose	-0.08639759385078895	0.651746469618683		ASV_3018 | g__Brevundimonas	g__Brevundimonas
+ASV_1650	Plasma Glucose	-0.18826680760676512	0.2117618383883087		ASV_1650 | g__Staphylococcus	g__Staphylococcus
+ASV_3022	Plasma Glucose	0.005342490930767222	0.9865587039975154		ASV_3022 | g__Staphylococcus	g__Staphylococcus
+ASV_2007	Plasma Glucose	0.04051117184211341	0.8598152766752687		ASV_2007 | g__Nosocomiicoccus	g__Nosocomiicoccus
+ASV_1819	Plasma L-Lactate	0.05885421065073569	0.779233147931349		ASV_1819 | g__Malacoplasma	g__Malacoplasma
+ASV_685	Plasma L-Lactate	-0.23394429759400565	0.09383278349975727	°	ASV_685 | g__Roseomonas	g__Roseomonas
+ASV_2336	Plasma L-Lactate	0.002950773446171892	0.9865587039975154		ASV_2336 | g__Paracoccus	g__Paracoccus
+ASV_3018	Plasma L-Lactate	-0.10050018733228903	0.6023594528218962		ASV_3018 | g__Brevundimonas	g__Brevundimonas
+ASV_1650	Plasma L-Lactate	0.01865904573577175	0.9386606841215385		ASV_1650 | g__Staphylococcus	g__Staphylococcus
+ASV_3022	Plasma L-Lactate	0.09763850467843072	0.6023594528218962		ASV_3022 | g__Staphylococcus	g__Staphylococcus
+ASV_2007	Plasma L-Lactate	-0.05197164558952825	0.8106101876240596		ASV_2007 | g__Nosocomiicoccus	g__Nosocomiicoccus
+ASV_1819	Plasma D-Lactate	-0.22323558369742763	0.10669121535005867		ASV_1819 | g__Malacoplasma	g__Malacoplasma
+ASV_685	Plasma D-Lactate	-0.23407002735456828	0.09383278349975727	°	ASV_685 | g__Roseomonas	g__Roseomonas
+ASV_2336	Plasma D-Lactate	-0.23172661080275173	0.09383278349975727	°	ASV_2336 | g__Paracoccus	g__Paracoccus
+ASV_3018	Plasma D-Lactate	-0.1426595157127696	0.4225680403829844		ASV_3018 | g__Brevundimonas	g__Brevundimonas
+ASV_1650	Plasma D-Lactate	-0.26170515037166475	0.06495907970307566	°	ASV_1650 | g__Staphylococcus	g__Staphylococcus
+ASV_3022	Plasma D-Lactate	-0.03126856208784994	0.8872248892569113		ASV_3022 | g__Staphylococcus	g__Staphylococcus
+ASV_2007	Plasma D-Lactate	0.007252025075347954	0.9865587039975154		ASV_2007 | g__Nosocomiicoccus	g__Nosocomiicoccus
+ASV_1819	Hepato-Somatic Index (HSI)	-0.052340373290955776	0.8106101876240596		ASV_1819 | g__Malacoplasma	g__Malacoplasma
+ASV_685	Hepato-Somatic Index (HSI)	-0.18272571935377094	0.21655645883422253		ASV_685 | g__Roseomonas	g__Roseomonas
+ASV_2336	Hepato-Somatic Index (HSI)	-0.03304064933824416	0.8872248892569113		ASV_2336 | g__Paracoccus	g__Paracoccus
+ASV_3018	Hepato-Somatic Index (HSI)	-0.1668689838126864	0.2932814638215625		ASV_3018 | g__Brevundimonas	g__Brevundimonas
+ASV_1650	Hepato-Somatic Index (HSI)	-0.16785300164595532	0.2932814638215625		ASV_1650 | g__Staphylococcus	g__Staphylococcus
+ASV_3022	Hepato-Somatic Index (HSI)	0.058731733573757584	0.779233147931349		ASV_3022 | g__Staphylococcus	g__Staphylococcus
+ASV_2007	Hepato-Somatic Index (HSI)	0.13787139439176171	0.4287811564345655		ASV_2007 | g__Nosocomiicoccus	g__Nosocomiicoccus

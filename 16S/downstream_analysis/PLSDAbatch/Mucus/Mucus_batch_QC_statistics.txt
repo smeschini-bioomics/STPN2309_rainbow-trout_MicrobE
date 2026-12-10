@@ -1,0 +1,297 @@
+Compartment: Mucus
+Top PC1 ASV: ASV_2332
+Biological covariate in technical-batch models and pRDA:
+Diet-by-Day grouping factor (Diet × Day).
+
+==============================================================================
+
+Technical factor: DNA extraction date
+Selected ASV: ASV_2332
+Reference batch: L
+Samples per batch:
+batch
+ A  I  J  K  L  M  N  O  P 
+ 3 15 21 19 23 22 23 22 15 
+
+Linear model: CLR abundance ~ Diet-by-Day group + technical batch
+
+Call:
+lm(formula = data[, i] ~ trt + batch.fix)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-1.5177 -0.1814 -0.0147  0.1628  4.3521 
+
+Coefficients:
+             Estimate Std. Error t value Pr(>|t|)   
+(Intercept)   0.03288    0.27760   0.118  0.90587   
+trtHC_day_01  0.12382    0.30332   0.408  0.68374   
+trtNC_day_02 -0.77124    0.32571  -2.368  0.01925 * 
+trtHC_day_02 -0.86492    0.30482  -2.837  0.00522 **
+trtNC_day_03 -0.68603    0.30854  -2.223  0.02778 * 
+trtHC_day_03 -0.68477    0.31360  -2.184  0.03065 * 
+trtNC_day_04 -0.73222    0.30323  -2.415  0.01703 * 
+trtHC_day_04 -0.70059    0.32586  -2.150  0.03326 * 
+trtNC_day_10 -0.70873    0.30385  -2.333  0.02109 * 
+trtHC_day_10 -0.72458    0.31054  -2.333  0.02105 * 
+trtNC_day_15 -0.71289    0.30355  -2.349  0.02024 * 
+trtHC_day_15 -0.91051    0.32578  -2.795  0.00592 **
+trtNC_day_22 -0.90296    0.30954  -2.917  0.00411 **
+trtHC_day_22 -0.79277    0.30398  -2.608  0.01009 * 
+batch.fixA   -0.35046    0.44680  -0.784  0.43414   
+batch.fixI    0.16734    0.24047   0.696  0.48765   
+batch.fixJ   -0.18431    0.22403  -0.823  0.41205   
+batch.fixK    0.13285    0.22850   0.581  0.56190   
+batch.fixM   -0.05774    0.22432  -0.257  0.79723   
+batch.fixN   -0.12476    0.21415  -0.583  0.56112   
+batch.fixO   -0.13971    0.21783  -0.641  0.52231   
+batch.fixP    0.07351    0.24162   0.304  0.76138   
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.7059 on 141 degrees of freedom
+Multiple R-squared:  0.1874,	Adjusted R-squared:  0.06641 
+F-statistic: 1.549 on 21 and 141 DF,  p-value: 0.07076
+
+
+Global batch test: partial F-test adjusted for Diet × Day
+Single term deletions
+
+Model:
+data[, i] ~ trt + batch.fix
+          Df Sum of Sq    RSS     AIC F value Pr(>F)
+batch.fix  8    2.3355 72.586 -103.86  0.5859 0.7882
+
+Raw pRDA adjusted R² fractions:
+                     Treatment Intersection       Batch Residuals
+DNA extraction date 0.05497228  0.003344034 0.007198379 0.9344853
+------------------------------------------------------------------------------
+
+Technical factor: Mechanical lysis device
+Selected ASV: ASV_2332
+Reference batch: Precellys
+Samples per batch:
+batch
+  Precellys TissueLyser 
+        160           3 
+
+Linear model: CLR abundance ~ Diet-by-Day group + technical batch
+
+Call:
+lm(formula = data[, i] ~ trt + batch.fix)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-1.4193 -0.1739  0.0067  0.1373  4.5220 
+
+Coefficients:
+                      Estimate Std. Error t value Pr(>|t|)   
+(Intercept)          -0.004108   0.210766  -0.019  0.98448   
+trtHC_day_01          0.132520   0.293899   0.451  0.65272   
+trtNC_day_02         -0.771947   0.298067  -2.590  0.01056 * 
+trtHC_day_02         -0.849962   0.291792  -2.913  0.00414 **
+trtNC_day_03         -0.677300   0.293899  -2.305  0.02258 * 
+trtHC_day_03         -0.707030   0.291792  -2.423  0.01660 * 
+trtNC_day_04         -0.670913   0.291792  -2.299  0.02289 * 
+trtHC_day_04         -0.703619   0.298067  -2.361  0.01955 * 
+trtNC_day_10         -0.708497   0.291792  -2.428  0.01638 * 
+trtHC_day_10         -0.783655   0.291792  -2.686  0.00807 **
+trtNC_day_15         -0.735564   0.293899  -2.503  0.01341 * 
+trtHC_day_15         -0.816491   0.305428  -2.673  0.00836 **
+trtNC_day_22         -0.886608   0.291792  -3.038  0.00281 **
+trtHC_day_22         -0.793445   0.291792  -2.719  0.00733 **
+batch.fixTissueLyser -0.311722   0.421531  -0.739  0.46078   
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.699 on 148 degrees of freedom
+Multiple R-squared:  0.1635,	Adjusted R-squared:  0.08438 
+F-statistic: 2.066 on 14 and 148 DF,  p-value: 0.01672
+
+
+Global batch test: partial F-test adjusted for Diet × Day
+Single term deletions
+
+Model:
+data[, i] ~ trt + batch.fix
+          Df Sum of Sq    RSS     AIC F value Pr(>F)
+batch.fix  1   0.26722 72.586 -103.86  0.5469 0.4608
+
+Raw pRDA adjusted R² fractions:
+                         Treatment Intersection         Batch Residuals
+Mechanical lysis device 0.05985991 -0.001543594 -5.264085e-05 0.9417363
+------------------------------------------------------------------------------
+
+Technical factor: PCR1 batch
+Selected ASV: ASV_2332
+Reference batch: PCR1_7
+Samples per batch:
+batch
+PCR1_5 PCR1_6 PCR1_7 PCR1_8 
+    41     40     42     40 
+
+Linear model: CLR abundance ~ Diet-by-Day group + technical batch
+
+Call:
+lm(formula = data[, i] ~ trt + batch.fix)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-1.3384 -0.1746 -0.0030  0.1224  4.4320 
+
+Coefficients:
+                Estimate Std. Error t value Pr(>|t|)   
+(Intercept)      0.08584    0.22780   0.377  0.70686   
+trtHC_day_01     0.13832    0.29597   0.467  0.64094   
+trtNC_day_02    -0.76428    0.29990  -2.548  0.01186 * 
+trtHC_day_02    -0.81868    0.29379  -2.787  0.00603 **
+trtNC_day_03    -0.69180    0.29326  -2.359  0.01965 * 
+trtHC_day_03    -0.69179    0.29492  -2.346  0.02034 * 
+trtNC_day_04    -0.66270    0.29299  -2.262  0.02518 * 
+trtHC_day_04    -0.67166    0.30078  -2.233  0.02706 * 
+trtNC_day_10    -0.63958    0.29880  -2.140  0.03398 * 
+trtHC_day_10    -0.74370    0.29519  -2.519  0.01283 * 
+trtNC_day_15    -0.79292    0.29443  -2.693  0.00791 **
+trtHC_day_15    -0.75409    0.31193  -2.418  0.01686 * 
+trtNC_day_22    -0.83094    0.29613  -2.806  0.00570 **
+trtHC_day_22    -0.73287    0.29834  -2.457  0.01520 * 
+batch.fixPCR1_5 -0.21795    0.16327  -1.335  0.18398   
+batch.fixPCR1_6 -0.11385    0.16027  -0.710  0.47863   
+batch.fixPCR1_8 -0.14331    0.16466  -0.870  0.38556   
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.7007 on 146 degrees of freedom
+Multiple R-squared:  0.1708,	Adjusted R-squared:  0.07994 
+F-statistic:  1.88 on 16 and 146 DF,  p-value: 0.02659
+
+
+Global batch test: partial F-test adjusted for Diet × Day
+Single term deletions
+
+Model:
+data[, i] ~ trt + batch.fix
+          Df Sum of Sq    RSS     AIC F value Pr(>F)
+batch.fix  3   0.89924 72.586 -103.86  0.6105 0.6092
+
+Raw pRDA adjusted R² fractions:
+            Treatment Intersection      Batch Residuals
+PCR1 batch 0.06043946 -0.002123149 0.02170376 0.9199799
+------------------------------------------------------------------------------
+
+Technical factor: Illumina sequencing plate
+Selected ASV: ASV_2332
+Reference batch: P3
+Samples per batch:
+batch
+P3 P4 
+84 79 
+
+Linear model: CLR abundance ~ Diet-by-Day group + technical batch
+
+Call:
+lm(formula = data[, i] ~ trt + batch.fix)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-1.3540 -0.1543  0.0079  0.1199  4.4876 
+
+Coefficients:
+             Estimate Std. Error t value Pr(>|t|)   
+(Intercept)  -0.06416    0.22275  -0.288  0.77373   
+trtHC_day_01  0.12728    0.29272   0.435  0.66434   
+trtNC_day_02 -0.75479    0.29864  -2.527  0.01254 * 
+trtHC_day_02 -0.84496    0.29172  -2.897  0.00435 **
+trtNC_day_03 -0.69041    0.29206  -2.364  0.01938 * 
+trtHC_day_03 -0.67843    0.29368  -2.310  0.02227 * 
+trtNC_day_04 -0.65804    0.29206  -2.253  0.02572 * 
+trtHC_day_04 -0.70362    0.29793  -2.362  0.01949 * 
+trtNC_day_10 -0.66417    0.29651  -2.240  0.02658 * 
+trtHC_day_10 -0.77865    0.29172  -2.669  0.00845 **
+trtNC_day_15 -0.76440    0.29167  -2.621  0.00969 **
+trtHC_day_15 -0.80362    0.30568  -2.629  0.00947 **
+trtNC_day_22 -0.85801    0.29368  -2.922  0.00403 **
+trtHC_day_22 -0.78058    0.29206  -2.673  0.00837 **
+batch.fixP4   0.09437    0.11374   0.830  0.40806   
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.6987 on 148 degrees of freedom
+Multiple R-squared:  0.1643,	Adjusted R-squared:  0.08525 
+F-statistic: 2.078 on 14 and 148 DF,  p-value: 0.016
+
+
+Global batch test: partial F-test adjusted for Diet × Day
+Single term deletions
+
+Model:
+data[, i] ~ trt + batch.fix
+          Df Sum of Sq    RSS     AIC F value Pr(>F)
+batch.fix  1   0.33604 72.586 -103.86  0.6884 0.4081
+
+Raw pRDA adjusted R² fractions:
+                           Treatment Intersection      Batch Residuals
+Illumina sequencing plate 0.06020673 -0.001890419 0.00869645 0.9329872
+------------------------------------------------------------------------------
+
+==============================================================================
+REARING-TANK ANALYSIS - NC
+
+Diet fixed at: NC
+Rearing tanks: J4, J6, K2
+Number of samples: 82
+
+Samples by Day × Tank:
+        tank_diet
+day_diet J4 J6 K2
+  day_01  3  4  4
+  day_02  3  4  4
+  day_03  4  4  4
+  day_04  4  4  4
+  day_10  4  4  4
+  day_15  4  4  4
+  day_22  4  4  4
+
+Variation partitioning: Day versus rearing tank
+
+Raw adjusted R² fractions:
+          Day Intersection       Tank Residuals
+NC 0.06518463 -0.004558107 0.01408336 0.9252901
+
+Interpretation:
+Day          = unique sampling-day fraction
+Intersection = shared Day / Tank fraction
+Tank         = unique rearing-tank fraction after accounting for Day
+Residuals    = unexplained fraction
+==============================================================================
+
+==============================================================================
+REARING-TANK ANALYSIS - HC
+
+Diet fixed at: HC
+Rearing tanks: J5, K1, K3
+Number of samples: 81
+
+Samples by Day × Tank:
+        tank_diet
+day_diet J5 K1 K3
+  day_01  4  4  4
+  day_02  4  4  4
+  day_03  4  4  4
+  day_04  4  4  3
+  day_10  4  4  4
+  day_15  3  3  4
+  day_22  4  4  4
+
+Variation partitioning: Day versus rearing tank
+
+Raw adjusted R² fractions:
+          Day Intersection       Tank Residuals
+HC 0.06071859 -0.001838479 0.01204155 0.9290783
+
+Interpretation:
+Day          = unique sampling-day fraction
+Intersection = shared Day / Tank fraction
+Tank         = unique rearing-tank fraction after accounting for Day
+Residuals    = unexplained fraction
+==============================================================================

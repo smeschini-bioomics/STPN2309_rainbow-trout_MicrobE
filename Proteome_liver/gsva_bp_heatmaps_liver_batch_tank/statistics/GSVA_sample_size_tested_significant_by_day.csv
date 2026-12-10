@@ -1,0 +1,8 @@
+"tissue","contrast","day","HC","NC","n_total","n_GO_BP_pathways_tested","FDR_main","n_significant_FDR_main","n_higher_HC_FDR_main","n_lower_HC_FDR_main","FDR_supplementary","n_significant_FDR_supplementary","n_higher_HC_FDR_supplementary","n_lower_HC_FDR_supplementary"
+"Liver","HC_vs_NC_day_01",1,11,12,23,3248,0.05,0,0,0,1e-04,0,0,0
+"Liver","HC_vs_NC_day_02",2,10,12,22,3248,0.05,0,0,0,1e-04,0,0,0
+"Liver","HC_vs_NC_day_03",3,11,11,22,3248,0.05,102,83,19,1e-04,1,1,0
+"Liver","HC_vs_NC_day_04",4,10,11,21,3248,0.05,839,540,299,1e-04,162,146,16
+"Liver","HC_vs_NC_day_10",10,11,11,22,3248,0.05,1525,852,673,1e-04,549,363,186
+"Liver","HC_vs_NC_day_15",15,12,12,24,3248,0.05,1718,1034,684,1e-04,747,466,281
+"Liver","HC_vs_NC_day_22",22,11,12,23,3248,0.05,1868,1088,780,1e-04,921,565,356

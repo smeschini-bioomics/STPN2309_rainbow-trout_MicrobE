@@ -1,0 +1,58 @@
+ Family: t  ( identity )
+Formula:          response ~ day_categ * diet + hptm_batch + (1 | rearing_tank)
+Dispersion:                ~day_categ * diet
+Data: dat
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+   -115.9      -3.5      94.0    -187.9       132 
+
+Random effects:
+
+Conditional model:
+ Groups       Name        Variance  Std.Dev. 
+ rearing_tank (Intercept) 1.785e-11 4.226e-06
+Number of obs: 168, groups:  rearing_tank, 6
+
+Conditional model:
+                        Estimate Std. Error z value Pr(>|z|)    
+(Intercept)            -2.056324   0.096351 -21.342  < 2e-16 ***
+day_categday_02         0.061908   0.100445   0.616 0.537674    
+day_categday_03         0.155774   0.098344   1.584 0.113202    
+day_categday_04         0.050076   0.097641   0.513 0.608050    
+day_categday_10        -0.116631   0.105463  -1.106 0.268772    
+day_categday_15         0.009236   0.104796   0.088 0.929772    
+day_categday_22        -0.039574   0.112002  -0.353 0.723836    
+dietHC                 -0.036904   0.107189  -0.344 0.730629    
+hptm_batchB            -0.044189   0.029386  -1.504 0.132638    
+hptm_batchC             0.143025   0.037605   3.803 0.000143 ***
+hptm_batchD             0.142320   0.029333   4.852 1.22e-06 ***
+hptm_batchE             0.374402   0.031880  11.744  < 2e-16 ***
+hptm_batchF             0.506812   0.030754  16.480  < 2e-16 ***
+hptm_batchG             0.575287   0.045114  12.752  < 2e-16 ***
+day_categday_02:dietHC  0.007720   0.113168   0.068 0.945610    
+day_categday_03:dietHC -0.005279   0.115199  -0.046 0.963452    
+day_categday_04:dietHC  0.099176   0.115036   0.862 0.388616    
+day_categday_10:dietHC -0.008350   0.121875  -0.069 0.945377    
+day_categday_15:dietHC -0.149041   0.119043  -1.252 0.210572    
+day_categday_22:dietHC -0.129660   0.127776  -1.015 0.310228    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Dispersion model:
+                       Estimate Std. Error z value Pr(>|z|)    
+(Intercept)             -1.3374     0.3248  -4.117 3.84e-05 ***
+day_categday_02         -1.0052     0.4251  -2.364   0.0181 *  
+day_categday_03         -1.1614     0.4627  -2.510   0.0121 *  
+day_categday_04         -1.1674     0.4538  -2.573   0.0101 *  
+day_categday_10         -0.6918     0.4130  -1.675   0.0939 .  
+day_categday_15         -0.7402     0.4108  -1.802   0.0715 .  
+day_categday_22         -0.4837     0.4072  -1.188   0.2349    
+dietHC                  -0.6576     0.4161  -1.581   0.1140    
+day_categday_02:dietHC  -0.1814     0.6419  -0.283   0.7775    
+day_categday_03:dietHC   0.8021     0.6107   1.313   0.1890    
+day_categday_04:dietHC   0.7226     0.6181   1.169   0.2424    
+day_categday_10:dietHC   0.2874     0.6043   0.476   0.6344    
+day_categday_15:dietHC  -0.1789     0.5754  -0.311   0.7558    
+day_categday_22:dietHC   0.1400     0.5484   0.255   0.7985    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1

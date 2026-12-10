@@ -1,0 +1,41 @@
+ Family: gaussian  ( identity )
+Formula:          response ~ day_categ * diet + hptm_batch + (1 | rearing_tank)
+Data: dat
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+    -78.4      -9.6      61.2    -122.4       146 
+
+Random effects:
+
+Conditional model:
+ Groups       Name        Variance  Std.Dev. 
+ rearing_tank (Intercept) 1.843e-11 4.293e-06
+ Residual                 2.826e-02 1.681e-01
+Number of obs: 168, groups:  rearing_tank, 6
+
+Dispersion estimate for gaussian family (sigma^2): 0.0283 
+
+Conditional model:
+                       Estimate Std. Error z value Pr(>|z|)    
+(Intercept)            -1.55557    0.06022 -25.833  < 2e-16 ***
+day_categday_02         0.01927    0.07091   0.272 0.785821    
+day_categday_03        -0.05929    0.07096  -0.836 0.403399    
+day_categday_04        -0.24212    0.06946  -3.486 0.000491 ***
+day_categday_10        -0.12003    0.07066  -1.699 0.089376 .  
+day_categday_15        -0.10852    0.07059  -1.537 0.124196    
+day_categday_22         0.05921    0.06960   0.851 0.394902    
+dietHC                 -0.04444    0.07032  -0.632 0.527431    
+hptm_batchB             0.14721    0.04811   3.060 0.002215 ** 
+hptm_batchC             0.03950    0.04870   0.811 0.417288    
+hptm_batchD             0.03779    0.04577   0.826 0.409018    
+hptm_batchE            -0.03144    0.04805  -0.654 0.512850    
+hptm_batchF             0.05715    0.04640   1.232 0.218036    
+hptm_batchG             0.17299    0.08457   2.046 0.040797 *  
+day_categday_02:dietHC -0.04208    0.09793  -0.430 0.667382    
+day_categday_03:dietHC -0.09411    0.09870  -0.954 0.340301    
+day_categday_04:dietHC  0.05419    0.09855   0.550 0.582404    
+day_categday_10:dietHC  0.01286    0.10081   0.128 0.898484    
+day_categday_15:dietHC -0.11790    0.09917  -1.189 0.234503    
+day_categday_22:dietHC -0.12470    0.09823  -1.270 0.204248    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1

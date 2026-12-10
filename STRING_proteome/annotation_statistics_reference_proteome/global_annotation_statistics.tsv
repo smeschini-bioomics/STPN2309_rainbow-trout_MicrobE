@@ -1,0 +1,12 @@
+metric	value
+FASTA header entries	46436
+Unique reference FASTA proteins	46436
+Duplicate FASTA protein IDs	0
+STRING annotation pairs in full term file	3948532
+STRING annotated proteins in full term file	45471
+Reference proteins with >=1 STRING annotation	45471
+Reference proteins without STRING annotation	965
+Percent reference proteome annotated	97.92187096218451
+STRING annotation pairs within reference proteome	3948532
+STRING categories within reference proteome	9
+STRING terms within reference proteome	26713

@@ -1,0 +1,59 @@
+ Family: gaussian  ( identity )
+Formula:          response ~ day_categ * diet + hptm_batch + (1 | rearing_tank)
+Dispersion:                ~day_categ * diet
+Data: dat
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+    103.1     212.4     -16.5      33.1       133 
+
+Random effects:
+
+Conditional model:
+ Groups       Name        Variance  Std.Dev. 
+ rearing_tank (Intercept) 1.879e-12 1.371e-06
+ Residual                        NA        NA
+Number of obs: 168, groups:  rearing_tank, 6
+
+Conditional model:
+                       Estimate Std. Error z value Pr(>|z|)    
+(Intercept)            -1.31481    0.15995  -8.220  < 2e-16 ***
+day_categday_02        -0.23992    0.16906  -1.419  0.15585    
+day_categday_03        -0.30070    0.17202  -1.748  0.08045 .  
+day_categday_04        -0.33306    0.16651  -2.000  0.04547 *  
+day_categday_10        -0.24669    0.17884  -1.379  0.16778    
+day_categday_15        -0.35159    0.19291  -1.823  0.06837 .  
+day_categday_22        -0.12274    0.17535  -0.700  0.48395    
+dietHC                 -0.49712    0.18491  -2.688  0.00718 ** 
+hptm_batchB             0.14733    0.06530   2.256  0.02406 *  
+hptm_batchC             0.55481    0.08569   6.474 9.51e-11 ***
+hptm_batchD             0.63613    0.06795   9.362  < 2e-16 ***
+hptm_batchE            -0.66483    0.07345  -9.051  < 2e-16 ***
+hptm_batchF            -0.59488    0.06668  -8.922  < 2e-16 ***
+hptm_batchG            -0.89654    0.13580  -6.602 4.06e-11 ***
+day_categday_02:dietHC  0.43362    0.20218   2.145  0.03197 *  
+day_categday_03:dietHC  0.41316    0.21285   1.941  0.05225 .  
+day_categday_04:dietHC  0.35211    0.20239   1.740  0.08189 .  
+day_categday_10:dietHC  0.16642    0.23238   0.716  0.47389    
+day_categday_15:dietHC  0.24298    0.22837   1.064  0.28734    
+day_categday_22:dietHC  0.07947    0.21445   0.371  0.71096    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Dispersion model:
+                        Estimate Std. Error z value Pr(>|z|)   
+(Intercept)            -0.656875   0.205834  -3.191  0.00142 **
+day_categday_02        -0.719778   0.291460  -2.470  0.01353 * 
+day_categday_03        -0.628452   0.291480  -2.156  0.03108 * 
+day_categday_04        -0.746248   0.290259  -2.571  0.01014 * 
+day_categday_10        -0.466520   0.292412  -1.595  0.11062   
+day_categday_15        -0.233297   0.291355  -0.801  0.42329   
+day_categday_22        -0.514128   0.296474  -1.734  0.08289 . 
+dietHC                 -0.351722   0.291503  -1.207  0.22759   
+day_categday_02:dietHC -0.263016   0.413442  -0.636  0.52467   
+day_categday_03:dietHC  0.190684   0.414472   0.460  0.64547   
+day_categday_04:dietHC -0.205668   0.434897  -0.473  0.63628   
+day_categday_10:dietHC  0.389992   0.432926   0.901  0.36768   
+day_categday_15:dietHC -0.322739   0.413901  -0.780  0.43554   
+day_categday_22:dietHC -0.001581   0.436266  -0.004  0.99711   
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1

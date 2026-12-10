@@ -1,0 +1,37 @@
+{
+  "config": {
+    "cv_thr": 1.0,
+    "p_thr": 0.05,
+    "df_thr": 1.0,
+    "eq_thr": 0.5,
+    "var_equal": false,
+    "is_paired": false,
+    "correction": "fdr",
+    "is_log2": true,
+    "allow_missing": true
+  },
+  "cond_1": [
+    "S_151",
+    "S_135",
+    "S_133",
+    "S_147",
+    "S_167",
+    "S_161",
+    "S_163",
+    "S_149",
+    "S_129"
+  ],
+  "cond_2": [
+    "S_157",
+    "S_155",
+    "S_153",
+    "S_141",
+    "S_139",
+    "S_123",
+    "S_125",
+    "S_127",
+    "S_137",
+    "S_121",
+    "S_159"
+  ]
+}

@@ -1,0 +1,8 @@
+"contrast","day","estimate","SE","df","z.ratio","p.value","p_adj","selected_model","contrast_scale","effect_interpretation","fold_change","sig"
+"HC - NC","1",1.21313808964866,0.403576339923403,Inf,3.0059693040452,0.00264735721133512,0.0030885834132243,"gamma_disp","log scale","HC/NC ratio after exponentiation",3.3640247172085,"**"
+"HC - NC","2",0.360645672153895,0.317377721810112,Inf,1.13632951329101,0.255818683417646,0.255818683417646,"gamma_disp","log scale","HC/NC ratio after exponentiation",1.43425517428716,""
+"HC - NC","3",1.07219681080505,0.229093769876195,Inf,4.6801657303229,2.86643109165095e-06,4.01300352831133e-06,"gamma_disp","log scale","HC/NC ratio after exponentiation",2.9217910770958,"***"
+"HC - NC","4",1.63642142410474,0.232281076927028,Inf,7.04500532610685,1.85454412973015e-12,3.24545222702777e-12,"gamma_disp","log scale","HC/NC ratio after exponentiation",5.1367543166222,"***"
+"HC - NC","10",2.81810392466652,0.269451903621208,Inf,10.4586528682617,1.33743599005929e-25,4.68102596520752e-25,"gamma_disp","log scale","HC/NC ratio after exponentiation",16.7450706375978,"***"
+"HC - NC","15",2.81766117930862,0.223580911193569,Inf,12.602422828795,2.04756668179575e-36,1.43329667725703e-35,"gamma_disp","log scale","HC/NC ratio after exponentiation",16.7376584762763,"***"
+"HC - NC","22",2.17514768406964,0.24694136180939,Inf,8.8083570452997,1.2699338455444e-18,2.96317897293693e-18,"gamma_disp","log scale","HC/NC ratio after exponentiation",8.80348516070333,"***"

@@ -1,0 +1,83 @@
+ Family: dirichlet 
+  Links: mumdCrel = logit; muhmdCrel = logit 
+Formula: cbind(dC_rel, mdC_rel, hmdC_rel) ~ diet * day + (1 | rearing_tank) 
+   Data: df (Number of observations: 168) 
+  Draws: 4 chains, each with iter = 3000; warmup = 1000; thin = 1;
+         total post-warmup draws = 8000
+
+Multilevel Hyperparameters:
+~rearing_tank (Number of levels: 6) 
+                        Estimate Est.Error l-95% CI u-95% CI Rhat Bulk_ESS
+sd(mumdCrel_Intercept)      0.04      0.04     0.00     0.14 1.00     1883
+sd(muhmdCrel_Intercept)     0.08      0.08     0.00     0.27 1.00     2295
+                        Tail_ESS
+sd(mumdCrel_Intercept)      2134
+sd(muhmdCrel_Intercept)     3034
+
+Regression Coefficients:
+                           Estimate Est.Error l-95% CI u-95% CI Rhat Bulk_ESS
+mumdCrel_Intercept            -2.50      0.06    -2.62    -2.40 1.00     2698
+muhmdCrel_Intercept           -3.77      0.11    -3.98    -3.57 1.00     3241
+mumdCrel_dietHC                0.08      0.08    -0.08     0.23 1.00     2848
+mumdCrel_dayday_02             0.10      0.07    -0.03     0.23 1.00     3868
+mumdCrel_dayday_03             0.08      0.07    -0.05     0.21 1.00     3739
+mumdCrel_dayday_04             0.18      0.06     0.05     0.30 1.00     3565
+mumdCrel_dayday_10             0.11      0.06    -0.02     0.23 1.00     3237
+mumdCrel_dayday_15             0.06      0.07    -0.07     0.19 1.00     3302
+mumdCrel_dayday_22             0.06      0.07    -0.07     0.19 1.00     3580
+mumdCrel_dietHC:dayday_02     -0.12      0.09    -0.30     0.07 1.00     3672
+mumdCrel_dietHC:dayday_03     -0.27      0.09    -0.45    -0.08 1.00     3856
+mumdCrel_dietHC:dayday_04     -0.34      0.09    -0.52    -0.16 1.00     3662
+mumdCrel_dietHC:dayday_10     -0.28      0.09    -0.46    -0.10 1.00     3332
+mumdCrel_dietHC:dayday_15     -0.16      0.09    -0.34     0.03 1.00     3368
+mumdCrel_dietHC:dayday_22      0.02      0.09    -0.16     0.20 1.00     3592
+muhmdCrel_dietHC              -0.03      0.15    -0.33     0.25 1.00     2792
+muhmdCrel_dayday_02           -0.05      0.12    -0.29     0.20 1.00     3912
+muhmdCrel_dayday_03           -0.21      0.13    -0.46     0.03 1.00     4200
+muhmdCrel_dayday_04           -0.38      0.14    -0.65    -0.11 1.00     3998
+muhmdCrel_dayday_10           -0.55      0.14    -0.83    -0.27 1.00     3925
+muhmdCrel_dayday_15           -0.44      0.14    -0.71    -0.18 1.00     3986
+muhmdCrel_dayday_22           -0.63      0.14    -0.91    -0.35 1.00     4312
+muhmdCrel_dietHC:dayday_02     0.18      0.17    -0.16     0.52 1.00     3579
+muhmdCrel_dietHC:dayday_03     0.11      0.18    -0.24     0.46 1.00     3973
+muhmdCrel_dietHC:dayday_04    -0.13      0.20    -0.52     0.25 1.00     3928
+muhmdCrel_dietHC:dayday_10     0.39      0.19     0.02     0.76 1.00     3779
+muhmdCrel_dietHC:dayday_15     0.08      0.19    -0.30     0.44 1.00     3780
+muhmdCrel_dietHC:dayday_22     0.53      0.19     0.16     0.90 1.00     3910
+                           Tail_ESS
+mumdCrel_Intercept             3370
+muhmdCrel_Intercept            4590
+mumdCrel_dietHC                3517
+mumdCrel_dayday_02             5141
+mumdCrel_dayday_03             5361
+mumdCrel_dayday_04             4926
+mumdCrel_dayday_10             5263
+mumdCrel_dayday_15             5105
+mumdCrel_dayday_22             4999
+mumdCrel_dietHC:dayday_02      4832
+mumdCrel_dietHC:dayday_03      5004
+mumdCrel_dietHC:dayday_04      5185
+mumdCrel_dietHC:dayday_10      5043
+mumdCrel_dietHC:dayday_15      5565
+mumdCrel_dietHC:dayday_22      4831
+muhmdCrel_dietHC               4197
+muhmdCrel_dayday_02            5118
+muhmdCrel_dayday_03            5539
+muhmdCrel_dayday_04            4898
+muhmdCrel_dayday_10            5636
+muhmdCrel_dayday_15            5238
+muhmdCrel_dayday_22            5470
+muhmdCrel_dietHC:dayday_02     5781
+muhmdCrel_dietHC:dayday_03     5932
+muhmdCrel_dietHC:dayday_04     5049
+muhmdCrel_dietHC:dayday_10     5433
+muhmdCrel_dietHC:dayday_15     5361
+muhmdCrel_dietHC:dayday_22     5143
+
+Further Distributional Parameters:
+    Estimate Est.Error l-95% CI u-95% CI Rhat Bulk_ESS Tail_ESS
+phi   534.10     43.75   452.80   622.88 1.00    10259     6278
+
+Draws were sampled using sampling(NUTS). For each parameter, Bulk_ESS
+and Tail_ESS are effective sample size measures, and Rhat is the potential
+scale reduction factor on split chains (at convergence, Rhat = 1).

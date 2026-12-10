@@ -1,0 +1,59 @@
+ Family: gaussian  ( identity )
+Formula:          response ~ day_categ * diet + hptm_batch + (1 | rearing_tank)
+Dispersion:                ~day_categ * diet
+Data: dat
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+    360.9     461.5    -145.4     290.9        96 
+
+Random effects:
+
+Conditional model:
+ Groups       Name        Variance Std.Dev.
+ rearing_tank (Intercept) 0.1098   0.3314  
+ Residual                     NA       NA  
+Number of obs: 131, groups:  rearing_tank, 6
+
+Conditional model:
+                        Estimate Std. Error z value Pr(>|z|)    
+(Intercept)            -4.101721   0.191338   -21.4  < 2e-16 ***
+day_categday_02        -0.907290   0.298081    -3.0 0.002336 ** 
+day_categday_03        -1.269400   0.456821    -2.8 0.005456 ** 
+day_categday_04        -1.274276   0.550665    -2.3 0.020664 *  
+day_categday_10        -0.359800   0.334048    -1.1 0.281441    
+day_categday_15        -0.716125   0.348496    -2.1 0.039889 *  
+day_categday_22        -1.225319   0.498235    -2.5 0.013920 *  
+dietHC                  0.019951   0.408817     0.0 0.961078    
+hptm_batchB             0.605551   0.194170     3.1 0.001817 ** 
+hptm_batchC            -0.810366   0.004533  -178.8  < 2e-16 ***
+hptm_batchD            -1.031064   0.183450    -5.6 1.91e-08 ***
+hptm_batchE             2.125859   0.005316   399.9  < 2e-16 ***
+hptm_batchF             1.215546   0.003205   379.3  < 2e-16 ***
+hptm_batchG             1.472682   0.329225     4.5 7.71e-06 ***
+day_categday_02:dietHC  0.961361   0.516214     1.9 0.062557 .  
+day_categday_03:dietHC  1.755409   0.630352     2.8 0.005356 ** 
+day_categday_04:dietHC  1.299252   0.714307     1.8 0.068927 .  
+day_categday_10:dietHC  1.559054   0.513154     3.0 0.002380 ** 
+day_categday_15:dietHC  1.756183   0.505842     3.5 0.000517 ***
+day_categday_22:dietHC  1.422038   0.593416     2.4 0.016559 *  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Dispersion model:
+                       Estimate Std. Error z value Pr(>|z|)    
+(Intercept)             -6.0899     0.3538  -17.21   <2e-16 ***
+day_categday_02          5.9946     0.4209   14.24   <2e-16 ***
+day_categday_03          6.2625     0.4474   14.00   <2e-16 ***
+day_categday_04          6.4662     0.4435   14.58   <2e-16 ***
+day_categday_10          5.8846     0.4592   12.81   <2e-16 ***
+day_categday_15          6.1695     0.4192   14.72   <2e-16 ***
+day_categday_22          6.4318     0.4332   14.85   <2e-16 ***
+dietHC                   6.0568     0.4190   14.46   <2e-16 ***
+day_categday_02:dietHC  -6.0783     0.5368  -11.32   <2e-16 ***
+day_categday_03:dietHC  -6.1927     0.5437  -11.39   <2e-16 ***
+day_categday_04:dietHC  -6.3923     0.5452  -11.72   <2e-16 ***
+day_categday_10:dietHC  -6.0404     0.5567  -10.85   <2e-16 ***
+day_categday_15:dietHC  -6.4567     0.5210  -12.39   <2e-16 ***
+day_categday_22:dietHC  -7.7341     0.5743  -13.47   <2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1

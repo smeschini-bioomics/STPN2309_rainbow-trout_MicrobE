@@ -1,0 +1,8 @@
+"tissue","contrast","day","HC","NC","n_total","n_GO_BP_pathways_tested","FDR_main","n_significant_FDR_main","n_higher_HC_FDR_main","n_lower_HC_FDR_main","FDR_supplementary","n_significant_FDR_supplementary","n_higher_HC_FDR_supplementary","n_lower_HC_FDR_supplementary"
+"Midgut","HC_vs_NC_day_01",1,10,11,21,3158,0.05,0,0,0,0.05,0,0,0
+"Midgut","HC_vs_NC_day_02",2,11,10,21,3158,0.05,0,0,0,0.05,0,0,0
+"Midgut","HC_vs_NC_day_03",3,9,11,20,3158,0.05,8,8,0,0.05,8,8,0
+"Midgut","HC_vs_NC_day_04",4,11,11,22,3158,0.05,0,0,0,0.05,0,0,0
+"Midgut","HC_vs_NC_day_10",10,11,11,22,3158,0.05,31,8,23,0.05,31,8,23
+"Midgut","HC_vs_NC_day_15",15,12,11,23,3158,0.05,16,0,16,0.05,16,0,16
+"Midgut","HC_vs_NC_day_22",22,11,11,22,3158,0.05,74,29,45,0.05,74,29,45

@@ -1,0 +1,3 @@
+Best model: K25_rs87654
+Raw ELBO: -60,654.98
+Selection criterion: highest raw ELBO.

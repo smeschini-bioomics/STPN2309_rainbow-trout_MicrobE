@@ -1,0 +1,6 @@
+metric	value
+Protein IDs in reference FASTA	46436
+Protein IDs in STRING term file	45471
+Shared FASTA and STRING protein IDs	45471
+FASTA proteins without STRING annotation	965
+STRING proteins absent from FASTA	0

@@ -1,0 +1,8 @@
+"","tissue","layer","day","median_abs_delta","ci_lower","ci_upper","n_tested"
+"Midgut_Mucus_microbiota_1","Midgut","Mucus_microbiota",1,0.35853367334125,0.3243022652895,0.406737551023017,42
+"Midgut_Mucus_microbiota_2","Midgut","Mucus_microbiota",2,0.454391529610926,0.242454600885,0.708074072214675,42
+"Midgut_Mucus_microbiota_3","Midgut","Mucus_microbiota",3,0.736864156166749,0.640292348983444,0.9422152893745,42
+"Midgut_Mucus_microbiota_4","Midgut","Mucus_microbiota",4,0.511955139752888,0.409952830436688,0.713814848197251,42
+"Midgut_Mucus_microbiota_10","Midgut","Mucus_microbiota",10,0.36099097794105,0.231885297520618,0.535741747735456,42
+"Midgut_Mucus_microbiota_15","Midgut","Mucus_microbiota",15,0.466065577801798,0.29754489656725,0.788454572205874,42
+"Midgut_Mucus_microbiota_22","Midgut","Mucus_microbiota",22,0.533044403910631,0.447075364718379,0.683900583103741,42
